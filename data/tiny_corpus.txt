@@ -1,0 +1,28 @@
+Natural language processing studies how computers work with human language.
+A language model learns patterns in words and predicts nearby words in context.
+Word embeddings represent each word as a dense vector in continuous space.
+Similar words often appear in similar contexts, so their vectors become close.
+
+Machine learning engineers train models with an optimization loop.
+Each step computes a forward pass, a loss value, gradients, and parameter updates.
+Gradient descent moves parameters toward lower loss across many iterations.
+Good implementations are simple, correct, and easy to explain.
+
+In skip gram training, a center word predicts surrounding context words.
+For each observed pair, negative sampling adds random noise words.
+The model increases scores for true pairs and decreases scores for noise pairs.
+This contrastive objective scales better than a full softmax over large vocabularies.
+
+Data preprocessing matters for quality.
+Tokenization, vocabulary filtering, and context window size shape the training signal.
+Frequent words can dominate learning, so downweighting and subsampling are common.
+Random seeds help reproducibility while debugging optimization behavior.
+
+Vector arithmetic can capture regularities.
+King and queen may be close by relation patterns.
+Paris and france can align with berlin and germany in semantic structure.
+These examples are imperfect on tiny datasets but improve on large corpora.
+
+This tiny corpus is included only to make the project runnable offline.
+You can replace it with any larger plain text corpus.
+Project gutenberg books, wikipedia dumps, or domain specific documents are all valid options.

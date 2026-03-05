@@ -1,0 +1,12 @@
+{
+  "corpus": "data/tiny_corpus.txt",
+  "embedding_dim": 50,
+  "window_size": 2,
+  "negatives": 5,
+  "epochs": 20,
+  "learning_rate": 0.05,
+  "min_count": 1,
+  "seed": 42,
+  "log_every": 500,
+  "outdir": "artifacts"
+}
